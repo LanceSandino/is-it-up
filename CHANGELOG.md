@@ -3,6 +3,21 @@
 All notable user-facing changes are documented here. This project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.3] - 2026-12-14
+
+Security release. Upgrading is recommended for every 2.x installation.
+
+### Security
+
+- Builds use Go 1.27.5, which fixes GO-2026-7052 in the standard library
+  (a CPU denial of service, reported 2026-12-08). govulncheck found the
+  affected code reachable in builds made with Go 1.27.4.
+- `golang.org/x/net` is updated to 0.64.0, which fixes GO-2026-7051.
+- The container build stage uses `golang:1.27.5-alpine`, pinned by digest.
+- Go module dependencies are updated to their latest releases, including the
+  AWS SDK for Go v2 1.49.1, `go-sql-driver/mysql` 1.11.0 and the MongoDB Go
+  driver 2.11.0. govulncheck reports no vulnerabilities.
+
 ## [2.1.2] - 2026-11-25
 
 Security release. Upgrading is recommended for every 2.x installation.
