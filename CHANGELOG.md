@@ -3,6 +3,15 @@
 All notable user-facing changes are documented here. This project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Updated the AWS SDK for Go v2 modules (core 1.51.1, `config` 1.34.2,
+  `secretsmanager` 1.53.2) and Smithy Go 1.31.2, and refreshed the pinned
+  `golang:1.27.5-alpine` build image digest. Routine updates; the 2.1.3
+  binaries and image scan clean.
+
 ## [2.1.3] - 2026-12-14
 
 Security release. Upgrading is recommended for every 2.x installation.
